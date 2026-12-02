@@ -1875,36 +1875,6 @@
     },
     {
       "provider": "google",
-      "model": "gemini-2.5-flash",
-      "variation": "cache_read",
-      "price_usd": 0.03,
-      "unit": "usd_per_mtok",
-      "last_validated": "2026-09-09",
-      "confidence": "verified",
-      "src": "https://ai.google.dev/gemini-api/docs/pricing"
-    },
-    {
-      "provider": "google",
-      "model": "gemini-2.5-flash",
-      "variation": "input",
-      "price_usd": 0.3,
-      "unit": "usd_per_mtok",
-      "last_validated": "2026-08-31",
-      "confidence": "verified",
-      "src": "https://ai.google.dev/gemini-api/docs/pricing"
-    },
-    {
-      "provider": "google",
-      "model": "gemini-2.5-flash",
-      "variation": "output",
-      "price_usd": 2.5,
-      "unit": "usd_per_mtok",
-      "last_validated": "2026-08-31",
-      "confidence": "verified",
-      "src": "https://ai.google.dev/gemini-api/docs/pricing"
-    },
-    {
-      "provider": "google",
       "model": "gemini-2.5-flash-lite",
       "variation": "cache_read",
       "price_usd": 0.01,
@@ -1930,66 +1900,6 @@
       "price_usd": 0.4,
       "unit": "usd_per_mtok",
       "last_validated": "2026-08-31",
-      "confidence": "verified",
-      "src": "https://ai.google.dev/gemini-api/docs/pricing"
-    },
-    {
-      "provider": "google",
-      "model": "gemini-2.5-pro",
-      "variation": "cache_read",
-      "price_usd": 0.125,
-      "unit": "usd_per_mtok",
-      "last_validated": "2026-09-09",
-      "confidence": "verified",
-      "src": "https://ai.google.dev/gemini-api/docs/pricing"
-    },
-    {
-      "provider": "google",
-      "model": "gemini-2.5-pro",
-      "variation": "input",
-      "price_usd": 1.25,
-      "unit": "usd_per_mtok",
-      "last_validated": "2026-08-31",
-      "confidence": "verified",
-      "src": "https://ai.google.dev/gemini-api/docs/pricing"
-    },
-    {
-      "provider": "google",
-      "model": "gemini-2.5-pro",
-      "variation": "output",
-      "price_usd": 10,
-      "unit": "usd_per_mtok",
-      "last_validated": "2026-08-31",
-      "confidence": "verified",
-      "src": "https://ai.google.dev/gemini-api/docs/pricing"
-    },
-    {
-      "provider": "google",
-      "model": "gemini-2.5-pro",
-      "variation": "tier2_cache_read",
-      "price_usd": 0.25,
-      "unit": "usd_per_mtok",
-      "last_validated": "2026-09-09",
-      "confidence": "verified",
-      "src": "https://ai.google.dev/gemini-api/docs/pricing"
-    },
-    {
-      "provider": "google",
-      "model": "gemini-2.5-pro",
-      "variation": "tier2_input",
-      "price_usd": 2.5,
-      "unit": "usd_per_mtok",
-      "last_validated": "2026-08-28",
-      "confidence": "verified",
-      "src": "https://ai.google.dev/gemini-api/docs/pricing"
-    },
-    {
-      "provider": "google",
-      "model": "gemini-2.5-pro",
-      "variation": "tier2_output",
-      "price_usd": 15,
-      "unit": "usd_per_mtok",
-      "last_validated": "2026-08-28",
       "confidence": "verified",
       "src": "https://ai.google.dev/gemini-api/docs/pricing"
     },
