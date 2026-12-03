@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "dataModified": "2026-12-02",
+  "dataModified": "2026-12-03",
   "license": "CC-BY-4.0",
   "prices": [
     {
@@ -3830,6 +3830,26 @@
       "price_usd": 4,
       "unit": "usd_per_mtok",
       "last_validated": "2026-11-10",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6-cyber",
+      "variation": "tier2_cache_write",
+      "price_usd": 50,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-03",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6-cyber",
+      "variation": "tier2_cache_write_12h",
+      "price_usd": 100,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-03",
       "confidence": "verified",
       "src": "https://developers.openai.com/api/docs/pricing"
     },
