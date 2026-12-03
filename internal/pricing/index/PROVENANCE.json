@@ -1,11 +1,11 @@
 {
-  "tag": "v2026.12.03-c349958",
-  "commit": "c349958f9972c21ea6db0f9c9640fd2a886ac365",
-  "fetched_at": "2026-12-03T06:53:23Z",
+  "tag": "v2026.12.03-9251f79",
+  "commit": "9251f79e76b61943fa5c0ad26c72728f57b7ad80",
+  "fetched_at": "2026-12-03T08:31:38Z",
   "files": {
     "LICENSE": "5ccbe94b1e7a301bc98322360bf45e5c8265f4c446588098de3f5dc2b775a7bf",
-    "current.json": "b7e7bb58f6dce8a6500f3229db339621903f9985a5c138fc0f5e49c0868ebffb",
-    "index.json": "f480ef2701a72ba226b0ce034429c92649cd5dda76840bfeda8ac2db49fa4a3e",
+    "current.json": "ba37897f10eba635f9161380f24313789ed4099110172e7c098bbec617494f30",
+    "index.json": "678d5b6be31d8a8fe76eeca5e501611e06e3a9027aa747527a11581a9865e11f",
     "models/anthropic/claude-3-5-haiku-20241022.vdcd25c2f.json": "301e13f9bddd2856bd039592ab91d4f2f4a9b0f4a9b9ed0306a206305f7422cf",
     "models/anthropic/claude-3-5-sonnet-20240620.v0269d672.json": "d130c5c0afb3b1f3cda32b540fdbf7d2d63851a080e848c69a39902bc2e01aac",
     "models/anthropic/claude-3-7-sonnet-20250219.va4cfdfe6.json": "e12db1a580a31bf0a3e72dce9fc226f2ed71507b0b339eae0212caa3c3ac1456",
