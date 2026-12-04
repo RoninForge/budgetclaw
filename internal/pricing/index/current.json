@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "dataModified": "2026-12-03",
+  "dataModified": "2026-12-04",
   "license": "CC-BY-4.0",
   "prices": [
     {
@@ -552,6 +552,46 @@
       "last_validated": "2026-11-16",
       "confidence": "verified",
       "src": "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+    },
+    {
+      "provider": "amazon",
+      "model": "ergo-1.0",
+      "variation": "cache_read",
+      "price_usd": 0.03,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-04",
+      "confidence": "verified",
+      "src": "https://aws.amazon.com/bedrock/pricing/"
+    },
+    {
+      "provider": "amazon",
+      "model": "ergo-1.0",
+      "variation": "cache_write",
+      "price_usd": 1.25,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-04",
+      "confidence": "verified",
+      "src": "https://aws.amazon.com/bedrock/pricing/"
+    },
+    {
+      "provider": "amazon",
+      "model": "ergo-1.0",
+      "variation": "input",
+      "price_usd": 1,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-04",
+      "confidence": "verified",
+      "src": "https://aws.amazon.com/bedrock/pricing/"
+    },
+    {
+      "provider": "amazon",
+      "model": "ergo-1.0",
+      "variation": "output",
+      "price_usd": 3,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-04",
+      "confidence": "verified",
+      "src": "https://aws.amazon.com/bedrock/pricing/"
     },
     {
       "provider": "amazon",
