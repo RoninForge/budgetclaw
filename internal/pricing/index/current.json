@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "dataModified": "2026-12-04",
+  "dataModified": "2026-12-09",
   "license": "CC-BY-4.0",
   "prices": [
     {
@@ -2330,6 +2330,36 @@
       "price_usd": 1.5,
       "unit": "usd_per_mtok",
       "last_validated": "2026-11-10",
+      "confidence": "verified",
+      "src": "https://dev.meta.ai/docs/pricing-rate-limits"
+    },
+    {
+      "provider": "meta",
+      "model": "muse-ember-1.1",
+      "variation": "cache_read",
+      "price_usd": 0,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-09",
+      "confidence": "verified",
+      "src": "https://dev.meta.ai/docs/pricing-rate-limits"
+    },
+    {
+      "provider": "meta",
+      "model": "muse-ember-1.1",
+      "variation": "input",
+      "price_usd": 0,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-09",
+      "confidence": "verified",
+      "src": "https://dev.meta.ai/docs/pricing-rate-limits"
+    },
+    {
+      "provider": "meta",
+      "model": "muse-ember-1.1",
+      "variation": "output",
+      "price_usd": 0,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-09",
       "confidence": "verified",
       "src": "https://dev.meta.ai/docs/pricing-rate-limits"
     },
