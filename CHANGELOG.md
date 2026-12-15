@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [v1.7.152] - 2026-12-15
+
+### Changed
+
+- pricing: refresh vendored ai-price-index to `v2026.12.14-1c7c6bc`. Point-in-time pricing means a new rate adds a new interval and does not change rows already priced at their then-effective rate, so no `backfill --rebuild` is needed.
+
+
 ## [v1.7.151] - 2026-12-13
 
 ### Changed
@@ -1409,7 +1416,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `budgetclaw config path` diagnostic helper
 - Claude Code plugin manifest with `/spend` skill and session-start hook
 
-[Unreleased]: https://github.com/RoninForge/budgetclaw/compare/v1.7.151...HEAD
+[Unreleased]: https://github.com/RoninForge/budgetclaw/compare/v1.7.152...HEAD
+[v1.7.152]: https://github.com/RoninForge/budgetclaw/compare/v1.7.151...v1.7.152
 [v1.7.151]: https://github.com/RoninForge/budgetclaw/compare/v1.7.150...v1.7.151
 [v1.7.150]: https://github.com/RoninForge/budgetclaw/compare/v1.7.149...v1.7.150
 [v1.7.149]: https://github.com/RoninForge/budgetclaw/compare/v1.7.148...v1.7.149
