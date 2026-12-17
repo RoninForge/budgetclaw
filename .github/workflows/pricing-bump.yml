@@ -89,8 +89,8 @@ jobs:
             # commit's date instead so the genuinely newest release wins.
             TMP="$(mktemp -d)"
             git clone --quiet --bare --filter=blob:none https://github.com/RoninForge/ai-price-index "$TMP/repo"
-            tag="$(git -C "$TMP/repo" for-each-ref --sort=-creatordate \
-              --format='%(refname:short)' 'refs/tags/v*' | head -n 1)"
+            tag="$(git -C "$TMP/repo" for-each-ref --count=1 --sort=-creatordate \
+              --format='%(refname:short)' 'refs/tags/v*')"
             rm -rf "$TMP"
           fi
 
