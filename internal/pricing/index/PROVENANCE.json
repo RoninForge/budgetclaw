@@ -1,10 +1,10 @@
 {
-  "tag": "v2026.12.17-0968429",
-  "commit": "0968429d214d59c4ecf12031482a8ed90ff0e7de",
-  "fetched_at": "2026-12-17T04:47:36Z",
+  "tag": "v2026.12.17-53389e9",
+  "commit": "53389e993b069886567a3efc55ce92429a3a4877",
+  "fetched_at": "2026-12-17T04:53:41Z",
   "files": {
     "LICENSE": "5ccbe94b1e7a301bc98322360bf45e5c8265f4c446588098de3f5dc2b775a7bf",
-    "current.json": "3e437a80ac02abd763d9e774449563ccbcc6c1ca9abda4981727d0e208055a8e",
+    "current.json": "a1fd4300aa5dd77bce1f61ecc67dea30d5d1379561a88e5aaa59264e81c9dac2",
     "index.json": "8cf64a57e37119283c2e659ff6ddf7018d4af6d596ca8659ff69afe7011a9092",
     "models/anthropic/claude-3-5-haiku-20241022.vdcd25c2f.json": "301e13f9bddd2856bd039592ab91d4f2f4a9b0f4a9b9ed0306a206305f7422cf",
     "models/anthropic/claude-3-5-sonnet-20240620.v0269d672.json": "d130c5c0afb3b1f3cda32b540fdbf7d2d63851a080e848c69a39902bc2e01aac",
