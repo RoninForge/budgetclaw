@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "dataModified": "2026-12-09",
+  "dataModified": "2026-12-13",
   "license": "CC-BY-4.0",
   "prices": [
     {
@@ -2875,36 +2875,6 @@
     },
     {
       "provider": "openai",
-      "model": "gpt-5",
-      "variation": "cache_read",
-      "price_usd": 0.125,
-      "unit": "usd_per_mtok",
-      "last_validated": "2026-06-22",
-      "confidence": "verified",
-      "src": "https://developers.openai.com/api/docs/pricing"
-    },
-    {
-      "provider": "openai",
-      "model": "gpt-5",
-      "variation": "input",
-      "price_usd": 1.25,
-      "unit": "usd_per_mtok",
-      "last_validated": "2026-06-22",
-      "confidence": "verified",
-      "src": "https://developers.openai.com/api/docs/pricing"
-    },
-    {
-      "provider": "openai",
-      "model": "gpt-5",
-      "variation": "output",
-      "price_usd": 10,
-      "unit": "usd_per_mtok",
-      "last_validated": "2026-06-22",
-      "confidence": "verified",
-      "src": "https://developers.openai.com/api/docs/pricing"
-    },
-    {
-      "provider": "openai",
       "model": "gpt-5.1",
       "variation": "cache_read",
       "price_usd": 0.125,
@@ -4045,6 +4015,106 @@
     },
     {
       "provider": "openai",
+      "model": "gpt-6-luna-healthcare",
+      "variation": "cache_read",
+      "price_usd": 0.01,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-13",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6-luna-healthcare",
+      "variation": "cache_write",
+      "price_usd": 0.125,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-13",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6-luna-healthcare",
+      "variation": "cache_write_12h",
+      "price_usd": 0.25,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-13",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6-luna-healthcare",
+      "variation": "input",
+      "price_usd": 0.1,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-13",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6-luna-healthcare",
+      "variation": "output",
+      "price_usd": 0.5,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-13",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6-luna-healthcare",
+      "variation": "tier2_cache_read",
+      "price_usd": 0.02,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-13",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6-luna-healthcare",
+      "variation": "tier2_cache_write",
+      "price_usd": 0.25,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-13",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6-luna-healthcare",
+      "variation": "tier2_cache_write_12h",
+      "price_usd": 0.5,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-13",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6-luna-healthcare",
+      "variation": "tier2_input",
+      "price_usd": 0.2,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-13",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6-luna-healthcare",
+      "variation": "tier2_output",
+      "price_usd": 0.75,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-13",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
       "model": "gpt-6-rosalind",
       "variation": "cache_read",
       "price_usd": 1,
@@ -4505,6 +4575,106 @@
     },
     {
       "provider": "openai",
+      "model": "gpt-6.1-terra-healthcare",
+      "variation": "cache_read",
+      "price_usd": 0.05,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-13",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6.1-terra-healthcare",
+      "variation": "cache_write",
+      "price_usd": 1.25,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-13",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6.1-terra-healthcare",
+      "variation": "cache_write_12h",
+      "price_usd": 2.5,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-13",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6.1-terra-healthcare",
+      "variation": "input",
+      "price_usd": 1,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-13",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6.1-terra-healthcare",
+      "variation": "output",
+      "price_usd": 5,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-13",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6.1-terra-healthcare",
+      "variation": "tier2_cache_read",
+      "price_usd": 0.1,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-13",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6.1-terra-healthcare",
+      "variation": "tier2_cache_write",
+      "price_usd": 2.5,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-13",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6.1-terra-healthcare",
+      "variation": "tier2_cache_write_12h",
+      "price_usd": 5,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-13",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6.1-terra-healthcare",
+      "variation": "tier2_input",
+      "price_usd": 2,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-13",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6.1-terra-healthcare",
+      "variation": "tier2_output",
+      "price_usd": 7.5,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-13",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
       "model": "gpt-6.2-astra",
       "variation": "cache_read",
       "price_usd": 0.4,
@@ -5005,111 +5175,261 @@
     },
     {
       "provider": "openai",
-      "model": "gpt-rosalind-discovery",
+      "model": "gpt-6.3-astra",
       "variation": "cache_read",
-      "price_usd": 0.5,
+      "price_usd": 0.4,
       "unit": "usd_per_mtok",
-      "last_validated": "2026-10-12",
+      "last_validated": "2026-12-13",
       "confidence": "verified",
       "src": "https://developers.openai.com/api/docs/pricing"
     },
     {
       "provider": "openai",
-      "model": "gpt-rosalind-discovery",
-      "variation": "input",
-      "price_usd": 5,
+      "model": "gpt-6.3-astra",
+      "variation": "cache_write",
+      "price_usd": 10,
       "unit": "usd_per_mtok",
-      "last_validated": "2026-10-12",
+      "last_validated": "2026-12-13",
       "confidence": "verified",
       "src": "https://developers.openai.com/api/docs/pricing"
     },
     {
       "provider": "openai",
-      "model": "gpt-rosalind-discovery",
-      "variation": "output",
-      "price_usd": 25,
-      "unit": "usd_per_mtok",
-      "last_validated": "2026-10-12",
-      "confidence": "verified",
-      "src": "https://developers.openai.com/api/docs/pricing"
-    },
-    {
-      "provider": "openai",
-      "model": "gpt-rosalind-research",
-      "variation": "cache_read",
-      "price_usd": 0.5,
-      "unit": "usd_per_mtok",
-      "last_validated": "2026-10-05",
-      "confidence": "verified",
-      "src": "https://developers.openai.com/api/docs/pricing"
-    },
-    {
-      "provider": "openai",
-      "model": "gpt-rosalind-research",
-      "variation": "input",
-      "price_usd": 5,
-      "unit": "usd_per_mtok",
-      "last_validated": "2026-10-05",
-      "confidence": "verified",
-      "src": "https://developers.openai.com/api/docs/pricing"
-    },
-    {
-      "provider": "openai",
-      "model": "gpt-rosalind-research",
-      "variation": "output",
-      "price_usd": 25,
-      "unit": "usd_per_mtok",
-      "last_validated": "2026-10-05",
-      "confidence": "verified",
-      "src": "https://developers.openai.com/api/docs/pricing"
-    },
-    {
-      "provider": "openai",
-      "model": "o3",
-      "variation": "cache_read",
-      "price_usd": 0.5,
-      "unit": "usd_per_mtok",
-      "last_validated": "2026-07-31",
-      "confidence": "verified",
-      "src": "https://developers.openai.com/api/docs/pricing"
-    },
-    {
-      "provider": "openai",
-      "model": "o3",
-      "variation": "input",
-      "price_usd": 2,
-      "unit": "usd_per_mtok",
-      "last_validated": "2026-06-17",
-      "confidence": "verified",
-      "src": "https://developers.openai.com/api/docs/pricing"
-    },
-    {
-      "provider": "openai",
-      "model": "o3",
-      "variation": "output",
-      "price_usd": 8,
-      "unit": "usd_per_mtok",
-      "last_validated": "2026-06-17",
-      "confidence": "verified",
-      "src": "https://developers.openai.com/api/docs/pricing"
-    },
-    {
-      "provider": "openai",
-      "model": "o3-pro",
-      "variation": "input",
+      "model": "gpt-6.3-astra",
+      "variation": "cache_write_12h",
       "price_usd": 20,
       "unit": "usd_per_mtok",
-      "last_validated": "2026-06-17",
+      "last_validated": "2026-12-13",
       "confidence": "verified",
       "src": "https://developers.openai.com/api/docs/pricing"
     },
     {
       "provider": "openai",
-      "model": "o3-pro",
-      "variation": "output",
-      "price_usd": 80,
+      "model": "gpt-6.3-astra",
+      "variation": "input",
+      "price_usd": 8,
       "unit": "usd_per_mtok",
-      "last_validated": "2026-06-17",
+      "last_validated": "2026-12-13",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6.3-astra",
+      "variation": "output",
+      "price_usd": 40,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-13",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6.3-astra",
+      "variation": "tier2_cache_read",
+      "price_usd": 0.8,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-13",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6.3-astra",
+      "variation": "tier2_cache_write",
+      "price_usd": 20,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-13",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6.3-astra",
+      "variation": "tier2_cache_write_12h",
+      "price_usd": 40,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-13",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6.3-astra",
+      "variation": "tier2_input",
+      "price_usd": 16,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-13",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6.3-astra",
+      "variation": "tier2_output",
+      "price_usd": 60,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-13",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6.3-astra-healthcare",
+      "variation": "cache_read",
+      "price_usd": 0.4,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-13",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6.3-astra-healthcare",
+      "variation": "cache_write",
+      "price_usd": 10,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-13",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6.3-astra-healthcare",
+      "variation": "cache_write_12h",
+      "price_usd": 20,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-13",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6.3-astra-healthcare",
+      "variation": "input",
+      "price_usd": 8,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-13",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6.3-astra-healthcare",
+      "variation": "output",
+      "price_usd": 40,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-13",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6.3-astra-healthcare",
+      "variation": "tier2_cache_read",
+      "price_usd": 0.8,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-13",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6.3-astra-healthcare",
+      "variation": "tier2_cache_write",
+      "price_usd": 20,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-13",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6.3-astra-healthcare",
+      "variation": "tier2_cache_write_12h",
+      "price_usd": 40,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-13",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6.3-astra-healthcare",
+      "variation": "tier2_input",
+      "price_usd": 16,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-13",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6.3-astra-healthcare",
+      "variation": "tier2_output",
+      "price_usd": 60,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-13",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-rosalind-discovery",
+      "variation": "cache_read",
+      "price_usd": 0.5,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-10-12",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-rosalind-discovery",
+      "variation": "input",
+      "price_usd": 5,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-10-12",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-rosalind-discovery",
+      "variation": "output",
+      "price_usd": 25,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-10-12",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-rosalind-research",
+      "variation": "cache_read",
+      "price_usd": 0.5,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-10-05",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-rosalind-research",
+      "variation": "input",
+      "price_usd": 5,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-10-05",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-rosalind-research",
+      "variation": "output",
+      "price_usd": 25,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-10-05",
       "confidence": "verified",
       "src": "https://developers.openai.com/api/docs/pricing"
     },
