@@ -2155,36 +2155,6 @@
     },
     {
       "provider": "google",
-      "model": "gemini-4-argon",
-      "variation": "cache_read",
-      "price_usd": 0.2,
-      "unit": "usd_per_mtok",
-      "last_validated": "2026-12-02",
-      "confidence": "verified",
-      "src": "https://aistudio.google.com/docs/pricing"
-    },
-    {
-      "provider": "google",
-      "model": "gemini-4-argon",
-      "variation": "input",
-      "price_usd": 4,
-      "unit": "usd_per_mtok",
-      "last_validated": "2026-12-02",
-      "confidence": "verified",
-      "src": "https://aistudio.google.com/docs/pricing"
-    },
-    {
-      "provider": "google",
-      "model": "gemini-4-argon",
-      "variation": "output",
-      "price_usd": 20,
-      "unit": "usd_per_mtok",
-      "last_validated": "2026-12-02",
-      "confidence": "verified",
-      "src": "https://aistudio.google.com/docs/pricing"
-    },
-    {
-      "provider": "google",
       "model": "gemini-4-carbon",
       "variation": "cache_read",
       "price_usd": 0.2,
