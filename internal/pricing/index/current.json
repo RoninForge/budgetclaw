@@ -2344,6 +2344,36 @@
       "src": "https://aistudio.google.com/docs/pricing"
     },
     {
+      "provider": "google",
+      "model": "gemini-helium",
+      "variation": "cache_read",
+      "price_usd": 0.075,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-22",
+      "confidence": "verified",
+      "src": "https://aistudio.google.com/docs/pricing"
+    },
+    {
+      "provider": "google",
+      "model": "gemini-helium",
+      "variation": "input",
+      "price_usd": 1.5,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-22",
+      "confidence": "verified",
+      "src": "https://aistudio.google.com/docs/pricing"
+    },
+    {
+      "provider": "google",
+      "model": "gemini-helium",
+      "variation": "output",
+      "price_usd": 7.5,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-22",
+      "confidence": "verified",
+      "src": "https://aistudio.google.com/docs/pricing"
+    },
+    {
       "provider": "meta",
       "model": "muse-ember-1.0",
       "variation": "cache_read",
