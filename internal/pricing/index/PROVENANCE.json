@@ -1,11 +1,11 @@
 {
-  "tag": "v2026.12.20-e1664b1",
-  "commit": "e1664b1aeffe03e181c8b87addd139f9613bfaa0",
-  "fetched_at": "2026-12-20T11:55:11Z",
+  "tag": "v2026.12.22-aa9bd6e",
+  "commit": "aa9bd6ea6e6e7efe90c2a0ba74ac398d3a456013",
+  "fetched_at": "2026-12-22T03:14:02Z",
   "files": {
     "LICENSE": "5ccbe94b1e7a301bc98322360bf45e5c8265f4c446588098de3f5dc2b775a7bf",
-    "current.json": "a1fd4300aa5dd77bce1f61ecc67dea30d5d1379561a88e5aaa59264e81c9dac2",
-    "index.json": "8cf64a57e37119283c2e659ff6ddf7018d4af6d596ca8659ff69afe7011a9092",
+    "current.json": "b67ee1b524b82f54c1cc82ac21fa15b3d7d37d352add6eaae18f6bc26fc5ea79",
+    "index.json": "0715a108db1c53a13c8901aebb468102c03ee5c4b12099bcf3fcb78ff14f1796",
     "models/anthropic/claude-3-5-haiku-20241022.vdcd25c2f.json": "301e13f9bddd2856bd039592ab91d4f2f4a9b0f4a9b9ed0306a206305f7422cf",
     "models/anthropic/claude-3-5-sonnet-20240620.v0269d672.json": "d130c5c0afb3b1f3cda32b540fdbf7d2d63851a080e848c69a39902bc2e01aac",
     "models/anthropic/claude-3-7-sonnet-20250219.va4cfdfe6.json": "e12db1a580a31bf0a3e72dce9fc226f2ed71507b0b339eae0212caa3c3ac1456",
@@ -27,11 +27,13 @@
     "models/anthropic/claude-opus-4-7.v1e4fb323.json": "0a465d128a6990cf8dd029765fafbad3fde64b7d4acc71a7f923d2333a788102",
     "models/anthropic/claude-opus-4-8.v2edb86b8.json": "8fe57e911227e2e7247df9e58318de2d9b0a2769a81518143b19f8420b64acc3",
     "models/anthropic/claude-opus-5-5.v95bba16d.json": "edd89a7a1e97bd69a52074eb38b8344fa23538d6324fbafb409faa8c7011f3ee",
+    "models/anthropic/claude-opus-5-6.v4cf61aed.json": "2d68e8f2d5da8f5b867eca80437e06e1905e452a9d4960da9108d1a1e8d67420",
     "models/anthropic/claude-opus-5.vf179801b.json": "7542a882bf645846258aa628460d77b98fe31fa141be7abf7685ba08f5213081",
     "models/anthropic/claude-sonnet-4-20250514.v36ca608a.json": "1b0bda006a982286849d7ed658f0cfcf9044dce166f5c03e43adda4ea2820c53",
     "models/anthropic/claude-sonnet-4-5-20250929.v693a1b02.json": "3b0b9763b83bedf18ef56cd59f3727e7558f33f4ab14aa5486d2dd4f7ab510c6",
     "models/anthropic/claude-sonnet-4-6.vda220fc4.json": "048dcb56bdc3a6c291adb493b3079bc00a6052f2e41892810cd01833c68e856b",
     "models/anthropic/claude-sonnet-5-5.v9319bed5.json": "ada93c32e0cfd7c9e9b49193ddeddcd726a92b171d6313108a8092c7706ab06a",
+    "models/anthropic/claude-sonnet-5-6.v55f05927.json": "1346c98fd8fb409280bd14c05892366a1e3bcbcb22f207a6dad056c1f62f05f6",
     "models/anthropic/claude-sonnet-5.v20f92871.json": "63c8ac5f1283983e219148e2503fcddd79e51d6511ee321c52f115edcbe780b6",
     "pricing-vectors.json": "3459d099cbf5be51f8a475da13a3e86e13db0e6b883c2d3f851ffd24ad65656c"
   }

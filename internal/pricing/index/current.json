@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "dataModified": "2026-12-17",
+  "dataModified": "2026-12-22",
   "license": "CC-BY-4.0",
   "prices": [
     {
@@ -1565,6 +1565,56 @@
     },
     {
       "provider": "anthropic",
+      "model": "claude-opus-5-6",
+      "variation": "cache_read",
+      "price_usd": 0.2,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-22",
+      "confidence": "verified",
+      "src": "https://docs.claude.com/en/docs/about-claude/pricing"
+    },
+    {
+      "provider": "anthropic",
+      "model": "claude-opus-5-6",
+      "variation": "cache_write_1h",
+      "price_usd": 8,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-22",
+      "confidence": "verified",
+      "src": "https://docs.claude.com/en/docs/about-claude/pricing"
+    },
+    {
+      "provider": "anthropic",
+      "model": "claude-opus-5-6",
+      "variation": "cache_write_5m",
+      "price_usd": 5,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-22",
+      "confidence": "verified",
+      "src": "https://docs.claude.com/en/docs/about-claude/pricing"
+    },
+    {
+      "provider": "anthropic",
+      "model": "claude-opus-5-6",
+      "variation": "input",
+      "price_usd": 4,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-22",
+      "confidence": "verified",
+      "src": "https://docs.claude.com/en/docs/about-claude/pricing"
+    },
+    {
+      "provider": "anthropic",
+      "model": "claude-opus-5-6",
+      "variation": "output",
+      "price_usd": 20,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-22",
+      "confidence": "verified",
+      "src": "https://docs.claude.com/en/docs/about-claude/pricing"
+    },
+    {
+      "provider": "anthropic",
       "model": "claude-sonnet-4-20250514",
       "variation": "cache_read",
       "price_usd": 0.3,
@@ -1810,6 +1860,56 @@
       "price_usd": 10,
       "unit": "usd_per_mtok",
       "last_validated": "2026-09-30",
+      "confidence": "verified",
+      "src": "https://docs.claude.com/en/docs/about-claude/pricing"
+    },
+    {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-6",
+      "variation": "cache_read",
+      "price_usd": 0.1,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-22",
+      "confidence": "verified",
+      "src": "https://docs.claude.com/en/docs/about-claude/pricing"
+    },
+    {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-6",
+      "variation": "cache_write_1h",
+      "price_usd": 4,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-22",
+      "confidence": "verified",
+      "src": "https://docs.claude.com/en/docs/about-claude/pricing"
+    },
+    {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-6",
+      "variation": "cache_write_5m",
+      "price_usd": 2.5,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-22",
+      "confidence": "verified",
+      "src": "https://docs.claude.com/en/docs/about-claude/pricing"
+    },
+    {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-6",
+      "variation": "input",
+      "price_usd": 2,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-22",
+      "confidence": "verified",
+      "src": "https://docs.claude.com/en/docs/about-claude/pricing"
+    },
+    {
+      "provider": "anthropic",
+      "model": "claude-sonnet-5-6",
+      "variation": "output",
+      "price_usd": 10,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-22",
       "confidence": "verified",
       "src": "https://docs.claude.com/en/docs/about-claude/pricing"
     },
@@ -2486,16 +2586,6 @@
     {
       "provider": "mistral",
       "model": "ministral-3-14b",
-      "variation": "cache_read",
-      "price_usd": 0.02,
-      "unit": "usd_per_mtok",
-      "last_validated": "2026-10-07",
-      "confidence": "verified",
-      "src": "https://docs.mistral.ai/inference/pricing"
-    },
-    {
-      "provider": "mistral",
-      "model": "ministral-3-14b",
       "variation": "input",
       "price_usd": 0.2,
       "unit": "usd_per_mtok",
@@ -2512,16 +2602,6 @@
       "last_validated": "2026-06-15",
       "confidence": "verified",
       "src": "https://mistral.ai/pricing"
-    },
-    {
-      "provider": "mistral",
-      "model": "ministral-3-3b",
-      "variation": "cache_read",
-      "price_usd": 0.01,
-      "unit": "usd_per_mtok",
-      "last_validated": "2026-10-07",
-      "confidence": "verified",
-      "src": "https://docs.mistral.ai/inference/pricing"
     },
     {
       "provider": "mistral",
@@ -2546,16 +2626,6 @@
     {
       "provider": "mistral",
       "model": "ministral-3-8b",
-      "variation": "cache_read",
-      "price_usd": 0.015,
-      "unit": "usd_per_mtok",
-      "last_validated": "2026-10-07",
-      "confidence": "verified",
-      "src": "https://docs.mistral.ai/inference/pricing"
-    },
-    {
-      "provider": "mistral",
-      "model": "ministral-3-8b",
       "variation": "input",
       "price_usd": 0.15,
       "unit": "usd_per_mtok",
@@ -2572,6 +2642,66 @@
       "last_validated": "2026-06-15",
       "confidence": "verified",
       "src": "https://mistral.ai/pricing"
+    },
+    {
+      "provider": "mistral",
+      "model": "mistral-5-flash",
+      "variation": "cache_read",
+      "price_usd": 0.025,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-22",
+      "confidence": "verified",
+      "src": "https://docs.mistral.ai/inference/pricing"
+    },
+    {
+      "provider": "mistral",
+      "model": "mistral-5-flash",
+      "variation": "input",
+      "price_usd": 0.21,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-22",
+      "confidence": "verified",
+      "src": "https://docs.mistral.ai/inference/pricing"
+    },
+    {
+      "provider": "mistral",
+      "model": "mistral-5-flash",
+      "variation": "output",
+      "price_usd": 0.6,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-22",
+      "confidence": "verified",
+      "src": "https://docs.mistral.ai/inference/pricing"
+    },
+    {
+      "provider": "mistral",
+      "model": "mistral-5-nano",
+      "variation": "cache_read",
+      "price_usd": 0.0125,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-22",
+      "confidence": "verified",
+      "src": "https://docs.mistral.ai/inference/pricing"
+    },
+    {
+      "provider": "mistral",
+      "model": "mistral-5-nano",
+      "variation": "input",
+      "price_usd": 0.105,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-22",
+      "confidence": "verified",
+      "src": "https://docs.mistral.ai/inference/pricing"
+    },
+    {
+      "provider": "mistral",
+      "model": "mistral-5-nano",
+      "variation": "output",
+      "price_usd": 0.3,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-22",
+      "confidence": "verified",
+      "src": "https://docs.mistral.ai/inference/pricing"
     },
     {
       "provider": "mistral",
@@ -2662,16 +2792,6 @@
       "last_validated": "2026-06-22",
       "confidence": "verified",
       "src": "https://mistral.ai/pricing/"
-    },
-    {
-      "provider": "mistral",
-      "model": "mistral-small-4",
-      "variation": "cache_read",
-      "price_usd": 0.015,
-      "unit": "usd_per_mtok",
-      "last_validated": "2026-10-07",
-      "confidence": "verified",
-      "src": "https://docs.mistral.ai/inference/pricing"
     },
     {
       "provider": "mistral",
@@ -4885,6 +5005,106 @@
     },
     {
       "provider": "openai",
+      "model": "gpt-6.2-cyber",
+      "variation": "cache_read",
+      "price_usd": 2,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-22",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6.2-cyber",
+      "variation": "cache_write",
+      "price_usd": 50,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-22",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6.2-cyber",
+      "variation": "cache_write_12h",
+      "price_usd": 100,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-22",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6.2-cyber",
+      "variation": "input",
+      "price_usd": 40,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-22",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6.2-cyber",
+      "variation": "output",
+      "price_usd": 200,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-22",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6.2-cyber",
+      "variation": "tier2_cache_read",
+      "price_usd": 4,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-22",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6.2-cyber",
+      "variation": "tier2_cache_write",
+      "price_usd": 100,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-22",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6.2-cyber",
+      "variation": "tier2_cache_write_12h",
+      "price_usd": 200,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-22",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6.2-cyber",
+      "variation": "tier2_input",
+      "price_usd": 80,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-22",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6.2-cyber",
+      "variation": "tier2_output",
+      "price_usd": 300,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-22",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
       "model": "gpt-6.2-sol",
       "variation": "cache_read",
       "price_usd": 0.1,
@@ -5280,6 +5500,106 @@
       "price_usd": 60,
       "unit": "usd_per_mtok",
       "last_validated": "2026-12-13",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6.3-astra-law",
+      "variation": "cache_read",
+      "price_usd": 0.4,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-22",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6.3-astra-law",
+      "variation": "cache_write",
+      "price_usd": 10,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-22",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6.3-astra-law",
+      "variation": "cache_write_12h",
+      "price_usd": 20,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-22",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6.3-astra-law",
+      "variation": "input",
+      "price_usd": 8,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-22",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6.3-astra-law",
+      "variation": "output",
+      "price_usd": 40,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-22",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6.3-astra-law",
+      "variation": "tier2_cache_read",
+      "price_usd": 0.8,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-22",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6.3-astra-law",
+      "variation": "tier2_cache_write",
+      "price_usd": 20,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-22",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6.3-astra-law",
+      "variation": "tier2_cache_write_12h",
+      "price_usd": 40,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-22",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6.3-astra-law",
+      "variation": "tier2_input",
+      "price_usd": 16,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-22",
+      "confidence": "verified",
+      "src": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-6.3-astra-law",
+      "variation": "tier2_output",
+      "price_usd": 60,
+      "unit": "usd_per_mtok",
+      "last_validated": "2026-12-22",
       "confidence": "verified",
       "src": "https://developers.openai.com/api/docs/pricing"
     },
