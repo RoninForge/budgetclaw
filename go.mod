@@ -7,7 +7,7 @@ require (
 	github.com/fsnotify/fsnotify v1.10.1
 	github.com/shirou/gopsutil/v4 v4.26.11
 	github.com/spf13/cobra v1.10.2
-	golang.org/x/crypto v0.61.0
+	golang.org/x/crypto v0.62.0
 	modernc.org/sqlite v1.64.0
 )
 
