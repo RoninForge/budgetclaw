@@ -1,0 +1,35 @@
+name: ci-retry-unassigned
+
+# GitHub cancels a job after 15 minutes when no hosted runner picks it up, which
+# happens often on macos-latest. Restart only those jobs: a job that ran any step
+# and failed is a real failure and stays red.
+
+on:
+  workflow_run:
+    workflows: ["CI"]
+    types: [completed]
+
+permissions:
+  actions: write
+
+jobs:
+  retry:
+    runs-on: ubuntu-latest
+    if: github.event.workflow_run.conclusion == 'failure' && github.event.workflow_run.run_attempt < 5
+    steps:
+      - name: Restart jobs that never got a runner
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          RUN_ID: ${{ github.event.workflow_run.id }}
+          ATTEMPT: ${{ github.event.workflow_run.run_attempt }}
+        run: |
+          set -euo pipefail
+          verdict="$(gh api "repos/$REPO/actions/runs/$RUN_ID/attempts/$ATTEMPT/jobs?per_page=100" --jq '
+            [.jobs[] | select(.conclusion != "success" and .conclusion != "skipped")]
+            | if length > 0 and all(.[]; .conclusion == "cancelled" and (.steps | length) == 0)
+              then "retry" else "keep" end')"
+          echo "attempt $ATTEMPT: $verdict"
+          if [ "$verdict" = retry ]; then
+            gh run rerun "$RUN_ID" --failed --repo "$REPO"
+          fi
