@@ -1,7 +1,7 @@
 {
-  "tag": "v2026.12.30-f417080",
-  "commit": "f417080a415a71f9472c612a5ff78e711d2c8bf4",
-  "fetched_at": "2026-12-30T13:58:59Z",
+  "tag": "v2026.12.31-0668955",
+  "commit": "066895542fa1471447fa41efeef57b024e124760",
+  "fetched_at": "2026-12-31T14:14:13Z",
   "files": {
     "LICENSE": "5ccbe94b1e7a301bc98322360bf45e5c8265f4c446588098de3f5dc2b775a7bf",
     "current.json": "406209e094b10ce70f13d80a48072d4ce00fe139f7ecc27248ef9c5f39b0c4b2",
