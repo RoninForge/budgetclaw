@@ -81,7 +81,7 @@ func TestRefreshInstallsVerifiedBundle(t *testing.T) {
 	if res.Models < 5 {
 		t.Errorf("Models = %d, want the real bundle's model count", res.Models)
 	}
-	if !strings.HasPrefix(res.Tag, "v2026.") {
+	if !datasetTagRE.MatchString(res.Tag) {
 		t.Errorf("Tag = %q, want it read from the signed trusted comment", res.Tag)
 	}
 	if res.KeyName != "ai-price-index-2026-07" {

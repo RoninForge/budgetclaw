@@ -4,6 +4,7 @@ import (
 	"encoding/json"
 	"os"
 	"path/filepath"
+	"regexp"
 	"strings"
 	"testing"
 )
@@ -210,7 +211,7 @@ func TestPricingProvenance(t *testing.T) {
 	if !strings.Contains(stdout, "dataset tag:") || !strings.Contains(stdout, "index commit:") {
 		t.Errorf("provenance output missing labels: %q", stdout)
 	}
-	if !strings.Contains(stdout, "v2026") {
+	if !regexp.MustCompile(`v\d{4}\.\d{2}\.\d{2}-[0-9a-f]{7,}`).MatchString(stdout) {
 		t.Errorf("provenance output should include the pinned tag: %q", stdout)
 	}
 }

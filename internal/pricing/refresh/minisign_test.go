@@ -5,9 +5,16 @@ import (
 	"errors"
 	"os"
 	"path/filepath"
+	"regexp"
 	"strings"
 	"testing"
 	"time"
+)
+
+// Any year: the fixture is refreshed to every new release.
+var (
+	datasetTagRE     = regexp.MustCompile(`^v\d{4}\.\d{2}\.\d{2}-[0-9a-f]{7,}$`)
+	trustedReleaseRE = regexp.MustCompile(`^ai-price-index v\d{4}\.\d{2}\.\d{2}-[0-9a-f]{7,} `)
 )
 
 // testdata holds a REAL bundle and signature fetched from the live
@@ -97,7 +104,7 @@ func TestVerifyLiveSignature(t *testing.T) {
 	}
 	// The trusted comment is where we record the release, and it is only
 	// believable because the second signature covers it.
-	if !strings.Contains(v.TrustedComment, "ai-price-index v2026.") {
+	if !trustedReleaseRE.MatchString(v.TrustedComment) {
 		t.Errorf("TrustedComment = %q, want it to name the dataset release", v.TrustedComment)
 	}
 	if !strings.Contains(v.TrustedComment, "dataModified=") {
