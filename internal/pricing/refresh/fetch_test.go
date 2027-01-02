@@ -268,7 +268,7 @@ func TestPlausibilityGates(t *testing.T) {
 	t.Run("rejects a future dataModified", func(t *testing.T) {
 		isolate(t)
 		tbl := base
-		tbl.DataDate = "2027-01-01"
+		tbl.DataDate = now.AddDate(1, 0, 0).Format("2006-01-02")
 		if err := checkPlausible(tbl, now); !errors.Is(err, ErrRejected) {
 			t.Errorf("error = %v, want ErrRejected", err)
 		}
