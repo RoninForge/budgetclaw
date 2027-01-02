@@ -158,8 +158,8 @@ func hostileGateCases() map[string]gateCase {
 		// nothing older than the bogus date could ever be installed.
 		"data dated next year": {
 			reason: ReasonFutureDataDate,
-			mutate: func(_ *testing.T, base pricing.ExternalTable) pricing.ExternalTable {
-				base.DataDate = "2027-01-01"
+			mutate: func(t *testing.T, base pricing.ExternalTable) pricing.ExternalTable {
+				base.DataDate = fixtureNow(t).AddDate(1, 0, 0).Format("2006-01-02")
 				return base
 			},
 		},
